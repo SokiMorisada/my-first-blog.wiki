@@ -1,0 +1,3 @@
+Welcome to the my-first-blog wiki!
+
+このグラフに対する見解として、あるデータにおいての相関関係を知ることができる。
